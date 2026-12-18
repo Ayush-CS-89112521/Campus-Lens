@@ -146,15 +146,3 @@ LOAD_ML_MODELS=false
 Images are saved in an `uploads/` folder created automatically.
 
 ---
-
-## 8. Contributors
-
-- Arnav Bansal (@TytonTerrapin)
-- Nakul Tanwar (@Nakul-28)
-- Ayush (@Ayush-CS-89112521)
-
----
-
-## 9. License
-
-MIT License
